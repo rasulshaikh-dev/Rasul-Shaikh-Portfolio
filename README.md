@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://rasul-shaikh-portfolio.vercel.app/">
-    <strong>🌐 View My Portfolio</strong>
+    <strong> View My Portfolio</strong>
   </a>
 </p>
 
@@ -12,22 +12,22 @@
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
 Hi, I'm **Rasul Shaikh**, a Frontend Developer passionate about building modern, responsive, and user-friendly web applications.
 
 I enjoy transforming ideas into interactive digital experiences using modern frontend technologies. I continuously work on improving my development skills through practical projects and learning.
 
-- 💻 Interested in frontend development and UI design.
-- 🚀 Focused on building responsive and interactive applications.
-- 📚 Always learning and exploring new technologies.
-- 🤝 Open to opportunities and collaboration.
+-  Interested in frontend development and UI design.
+-  Focused on building responsive and interactive applications.
+-  Always learning and exploring new technologies.
+-  Open to opportunities and collaboration.
 
-## 🚀 Live Portfolio
+##  Live Portfolio
 
 **Portfolio Website:** [Visit My Portfolio](https://rasul-shaikh-portfolio.vercel.app/)
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Frontend
 - React.js
@@ -50,7 +50,7 @@ I enjoy transforming ideas into interactive digital experiences using modern fro
 - Component-Based Development
 - Frontend UI Development
 
-## 📂 Featured Projects
+##  Featured Projects
 
 ### 1. MERCORA
 
@@ -104,13 +104,13 @@ A movie and TV-show discovery application inspired by modern streaming platforms
 
 ---
 
-## 🎓 Education & Certifications
+##  Education & Certifications
 
 Details about my education, certifications, and learning achievements are available on my portfolio website.
 
 **Visit:** [My Portfolio](https://rasul-shaikh-portfolio.vercel.app/)
 
-## ⚙️ Run This Portfolio Locally
+##  Run This Portfolio Locally
 
 ### Prerequisites
 
@@ -163,7 +163,7 @@ http://localhost:3000
 | `npm run build` | Create the production build |
 | `npm run preview` | Preview the production build |
 
-## 🧪 Testing & Verification
+##  Testing & Verification
 
 Run the utility tests individually:
 
@@ -186,7 +186,7 @@ npm run lint
 npm run build
 ```
 
-## 🌍 Deployment
+##  Deployment
 
 This portfolio is deployed using **Vercel**.
 
@@ -201,7 +201,7 @@ This portfolio is deployed using **Vercel**.
 5. Set the output directory to `dist`.
 6. Click **Deploy**.
 
-## 📬 Contact Me
+##  Contact Me
 
 I'm open to frontend development opportunities, collaboration, and exciting projects.
 
@@ -212,7 +212,7 @@ I'm open to frontend development opportunities, collaboration, and exciting proj
 ---
 
 <p align="center">
-  ⭐ Thank you for visiting my portfolio and exploring my projects!
+   Thank you for visiting my portfolio and exploring my projects!
 </p>
 
 <p align="center">
