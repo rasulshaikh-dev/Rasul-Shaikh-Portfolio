@@ -1,8 +1,14 @@
 # Rasul Shaikh | Frontend Developer
 
-\<p align="center">   \<a href="[https://rasul-shaikh-portfolio.vercel.app/](https://rasul-shaikh-portfolio.vercel.app/)">     \<strong>🌐 View My Portfolio\</strong>   \</a> \</p>
+<p align="center">
+  <a href="https://rasul-shaikh-portfolio.vercel.app/">
+    <strong>🌐 View My Portfolio</strong>
+  </a>
+</p>
 
-\<p align="center">   A modern, responsive developer portfolio showcasing my projects, technical skills, and frontend development journey. \</p>
+<p align="center">
+  A modern, responsive developer portfolio showcasing my projects, technical skills, and frontend development journey.
+</p>
 
 ---
 
@@ -19,13 +25,11 @@ I enjoy transforming ideas into interactive digital experiences using modern fro
 
 ## 🚀 Live Portfolio
 
-**Portfolio Website:**
-[https://rasul-shaikh-portfolio.vercel.app/](https://rasul-shaikh-portfolio.vercel.app/)
+**Portfolio Website:** [Visit My Portfolio](https://rasul-shaikh-portfolio.vercel.app/)
 
 ## 🛠️ Tech Stack
 
-**Frontend**
-
+### Frontend
 - React.js
 - TypeScript
 - JavaScript
@@ -33,16 +37,14 @@ I enjoy transforming ideas into interactive digital experiences using modern fro
 - CSS3
 - Tailwind CSS
 
-**Tools & Platforms**
-
+### Tools & Platforms
 - Vite
 - Git
 - GitHub
 - VS Code
 - Vercel
 
-**Other Skills**
-
+### Other Skills
 - Responsive Web Design
 - REST API Integration
 - Component-Based Development
@@ -54,12 +56,14 @@ I enjoy transforming ideas into interactive digital experiences using modern fro
 
 A web development project demonstrating modern frontend development and responsive user interface design.
 
+**Features:**
 - Modern user interface
 - Responsive design
 - Interactive user experience
 
-**Live Demo:** [https://mercora-plum.vercel.app/](https://mercora-plum.vercel.app/)
-**GitHub Repository:** [https://github.com/rasulshaikh-dev/mercora](https://github.com/rasulshaikh-dev/mercora)
+**Live Demo:** [View MERCORA](https://mercora-plum.vercel.app/)
+
+**GitHub Repository:** [MERCORA Repository](https://github.com/rasulshaikh-dev/mercora)
 
 ---
 
@@ -67,8 +71,7 @@ A web development project demonstrating modern frontend development and responsi
 
 A GitHub profile dashboard that displays profile information, repository statistics, and programming language insights.
 
-**Features**
-
+**Features:**
 - GitHub profile information
 - Repository statistics
 - Top programming languages
@@ -76,8 +79,9 @@ A GitHub profile dashboard that displays profile information, repository statist
 - Search history
 - Responsive dashboard interface
 
-**Live Demo:** [https://gpd-github-profile-dashboard.vercel.app/](https://gpd-github-profile-dashboard.vercel.app/)
-**GitHub Repository:** [https://github.com/rasulshaikh-dev/GPD-GitHub-Profile-Dashboard-](https://github.com/rasulshaikh-dev/GPD-GitHub-Profile-Dashboard-)
+**Live Demo:** [View GPD](https://gpd-github-profile-dashboard.vercel.app/)
+
+**GitHub Repository:** [GPD Repository](https://github.com/rasulshaikh-dev/GPD-GitHub-Profile-Dashboard-)
 
 ---
 
@@ -85,8 +89,7 @@ A GitHub profile dashboard that displays profile information, repository statist
 
 A movie and TV-show discovery application inspired by modern streaming platforms, built using React and Vite with TMDB API integration.
 
-**Features**
-
+**Features:**
 - Browse movies and TV shows
 - Search movies and shows
 - View detailed movie information
@@ -95,8 +98,9 @@ A movie and TV-show discovery application inspired by modern streaming platforms
 - Profile interface
 - Responsive design
 
-**Live Demo:** [https://movieshub-platform.vercel.app/home](https://movieshub-platform.vercel.app/home)
-**GitHub Repository:** [https://github.com/rasulshaikh-dev/MoviesHub](https://github.com/rasulshaikh-dev/MoviesHub)
+**Live Demo:** [View MoviesHub](https://movieshub-platform.vercel.app/home)
+
+**GitHub Repository:** [MoviesHub Repository](https://github.com/rasulshaikh-dev/MoviesHub)
 
 ---
 
@@ -104,11 +108,13 @@ A movie and TV-show discovery application inspired by modern streaming platforms
 
 Details about my education, certifications, and learning achievements are available on my portfolio website.
 
-**Visit:** [https://rasul-shaikh-portfolio.vercel.app/](https://rasul-shaikh-portfolio.vercel.app/)
+**Visit:** [My Portfolio](https://rasul-shaikh-portfolio.vercel.app/)
 
 ## ⚙️ Run This Portfolio Locally
 
 ### Prerequisites
+
+Make sure you have the following installed:
 
 - Node.js
 - npm
@@ -142,32 +148,38 @@ npm run dev
 
 **5. Open the local application**
 
+Visit:
+
 ```text
 http://localhost:3000
 ```
 
 ### Available Scripts
 
-| Command           | Description              |
-| ----------------- | ------------------------ |
-| `npm run dev`     | Start development server |
-| `npm run lint`    | Run TypeScript checks    |
-| `npm run build`   | Create production build  |
-| `npm run preview` | Preview production build |
+| Command | Description |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run lint` | Run TypeScript checks |
+| `npm run build` | Create the production build |
+| `npm run preview` | Preview the production build |
 
 ## 🧪 Testing & Verification
 
-Run the utility tests:
+Run the utility tests individually:
+
+**Contact form validation test**
 
 ```bash
 npx --yes tsx --test src/utils/contactValidation.test.ts
 ```
 
+**Scroll-spy utility test**
+
 ```bash
 npx --yes tsx --test src/utils/scrollSpy.test.ts
 ```
 
-Run TypeScript checks and production build:
+Run TypeScript checks and the production build:
 
 ```bash
 npm run lint
@@ -178,13 +190,12 @@ npm run build
 
 This portfolio is deployed using **Vercel**.
 
-**Live Website:**
-[https://rasul-shaikh-portfolio.vercel.app/](https://rasul-shaikh-portfolio.vercel.app/)
+**Live Website:** [https://rasul-shaikh-portfolio.vercel.app/](https://rasul-shaikh-portfolio.vercel.app/)
 
-To deploy your own copy:
+### Deploy Your Own Copy
 
 1. Fork or clone this repository.
-2. Import the repository into Vercel.
+2. Import the repository into [Vercel](https://vercel.com/).
 3. Select **Vite** as the framework preset.
 4. Set the build command to `npm run build`.
 5. Set the output directory to `dist`.
@@ -194,12 +205,16 @@ To deploy your own copy:
 
 I'm open to frontend development opportunities, collaboration, and exciting projects.
 
-- **Email:** [rasulshaikh.dev@gmail.com](mailto\:rasulshaikh.dev@gmail.com)
+- **Email:** [rasulshaikh.dev@gmail.com](mailto:rasulshaikh.dev@gmail.com)
 - **GitHub:** [rasulshaikh-dev](https://github.com/rasulshaikh-dev)
 - **Portfolio:** [rasul-shaikh-portfolio.vercel.app](https://rasul-shaikh-portfolio.vercel.app/)
 
 ---
 
-\<p align="center">   ⭐ Thank you for visiting my portfolio and exploring my projects! \</p>
+<p align="center">
+  ⭐ Thank you for visiting my portfolio and exploring my projects!
+</p>
 
-\<p align="center">   \*\*Built with ❤️ by Rasul Shaikh\*\* \</p>
+<p align="center">
+  <strong>Built with ❤️ by Rasul Shaikh</strong>
+</p>
